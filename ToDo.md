@@ -1,5 +1,3 @@
-ToDo
----
 * Check each epub for duplicate files. Not sure how common this is.
 * Change the html sed commands to only change filenames, not text.
 * Change the syntax to take arguments, instead of blindly operating on all epub files.
