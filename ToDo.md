@@ -6,4 +6,4 @@ Mostly the script does what I need it to do, so I am unlikely to implement these
 * Ideally, use epubcheck to validate the result. This is slightly complicated because what I really care about is if I have added any more warnings, ignoring those that existed already.
 * Support optimization of more [file types inside an EPUB](https://github.com/iemcd/epub2nook/wiki/Files-inside-an-EPUB).
 * Experiment with different compression levels for zip.
-* Currently, all images get converted to a smaller, 16-color, greyscale png image. While the png tends to be smaller than the source file, I'm not sure that the conversion to png is actually necessary. Therefore, I should experiment with different image formats than png.
+* Currently, all images get converted to a smaller, 16-color, greyscale png image. For whatever reason, a png file tends to be smaller than any other format, but this conversion does also necessitate changing all the references to each image in other files, as it changes the extension. Investigate why this is so - it seems somewhat non-intuitive.
